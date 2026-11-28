@@ -6,6 +6,13 @@ Ward-Beck Systems sub-assembly SA14-077. A circuit-board assembly used inside mo
 
 [M520](https://wardbecksystems.github.io/WBSps.ca/PAGES/M520.html) · [M520A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M520A.html) · [M521](https://wardbecksystems.github.io/WBSps.ca/PAGES/M521.html) · [M521A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M521A.html) · [M523](https://wardbecksystems.github.io/WBSps.ca/PAGES/M523.html)
 
+| Folder | What is in it |
+|---|---|
+| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
+| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
+| [MANUALS/](MANUALS/) | parts lists, manual pages |
+| [OCR/](OCR/) | the note of every file |
+
 ## Variants
 
 Drawing numbers read `14-077-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
